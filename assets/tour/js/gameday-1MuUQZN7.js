@@ -1,0 +1,1 @@
+import{t as e}from"./winter-B1WIrj9h.js";var t=e(`gameday`);export{t as createScene};
