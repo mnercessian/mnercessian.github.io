@@ -1,1 +1,0 @@
-import{g as e}from"./engine-BQSirK-h.js";import{t}from"./winter-DTTyuaVp.js";var n=t(`stadium`,t=>({shows:e(t,.48,.6)}));export{n as createScene};
