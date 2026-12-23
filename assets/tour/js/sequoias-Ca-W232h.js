@@ -1,0 +1,1 @@
+import{t as e}from"./winter-DTTyuaVp.js";var t=e(`sequoias`);export{t as createScene};

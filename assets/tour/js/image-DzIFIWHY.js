@@ -1,0 +1,1 @@
+async function e(e){let t=await fetch(e);if(!t.ok)throw Error(`${t.status} for ${e}`);return createImageBitmap(await t.blob(),{colorSpaceConversion:`none`,premultiplyAlpha:`none`})}export{e as t};

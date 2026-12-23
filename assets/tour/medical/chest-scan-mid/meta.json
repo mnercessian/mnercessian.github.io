@@ -1,0 +1,56 @@
+{
+ "shape": [
+  201,
+  186,
+  218
+ ],
+ "layers": 126,
+ "sheets": 2,
+ "atlas": [
+  11,
+  12
+ ],
+ "spacing_mm": [
+  1.7015,
+  1.6987,
+  1.7018
+ ],
+ "air": 0.12,
+ "curve": [
+  [
+   -1000,
+   -500,
+   -150,
+   250,
+   1300
+  ],
+  [
+   0.0,
+   0.29,
+   0.42,
+   0.8,
+   1.0
+  ]
+ ],
+ "patches": [
+  32,
+  32,
+  64
+ ],
+ "nodule": {
+  "center": [
+   0.7002,
+   0.2579,
+   0.6604
+  ],
+  "size_mm": [
+   39.4,
+   33.4,
+   24.0
+  ]
+ },
+ "axes": "x right, y front, z head",
+ "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+ "license": "CC BY 3.0",
+ "attribution": "Armato et al., LIDC-IDRI, The Cancer Imaging Archive"
+}
