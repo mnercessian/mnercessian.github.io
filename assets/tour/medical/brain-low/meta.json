@@ -1,0 +1,56 @@
+{
+ "shape": [
+  92,
+  71,
+  76
+ ],
+ "layers": 126,
+ "sheets": 1,
+ "atlas": [
+  10,
+  13
+ ],
+ "spacing_mm": [
+  1.7935,
+  1.7958,
+  1.7961
+ ],
+ "air": 0.12,
+ "corner_mm": [
+  -93.0,
+  -62.0,
+  -110.0
+ ],
+ "size_mm": [
+  165.0,
+  136.5,
+  127.5
+ ],
+ "surface": {
+  "size_mm": 62.0,
+  "middle": 0.44,
+  "source": "https://arxiv.org/abs/2409.11983",
+  "license": "CC BY 4.0",
+  "attribution": "Fehrentz, Azampour, Dorent, Rasheed, Galvin, Golby, Wells, Frisken, Navab, Haouchine, 2024",
+  "changes": "redrawn as an illustration; only the layout of the vessels is the photo's"
+ },
+ "heights": {
+  "mm": 3,
+  "low": [
+   -94.75,
+   -94.75
+  ],
+  "shape": [
+   64,
+   64
+  ]
+ },
+ "tumor": {
+  "points": 6608,
+  "faces": 13212
+ },
+ "axes": "right, up, out of the head; mm from the middle of the tumor",
+ "source": "https://doi.org/10.7937/3RAG-D070",
+ "license": "CC BY 4.0",
+ "attribution": "Juvekar et al., ReMIND, The Cancer Imaging Archive"
+}

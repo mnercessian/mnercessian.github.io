@@ -1,0 +1,1 @@
+function e(e){document.getElementById(`tour-canvas`).style.transition=`none`,window.__tour={state:e.state,readFor:e.readFor,async seek(t,n){await document.fonts.ready,await e.seek(t,n)},freezeClock(t){e.clock.frozen=t,e.clock.t=t}}}export{e as installHooks};
